@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amber Tide — Lombok Pier Fishing</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #171233;
+    background: radial-gradient(1200px 700px at 50% 30%, #342a5e 0%, #171233 70%);
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  }
+  #wrap { width: min(1280px, 98vw); }
+  canvas {
+    display: block; width: 100%; height: auto;
+    border-radius: 14px;
+    box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 3px rgba(255,196,107,.35);
+    touch-action: none; user-select: none; -webkit-user-select: none;
+  }
+  p {
+    color: #cbb8d9; text-align: center; margin: 12px 0 0; font-size: 15px;
+  }
+  p b { color: #ffd9a8; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <p><b>Amber Tide</b> — hold <b>SPACE</b> / mouse to cast &amp; reel, strike on the <b>!</b>,
+     <b>A/D</b> pick a spot, <b>B</b> shop, <b>P</b> pause, <b>M</b> sound, <b>H</b> help.
+     Earn each day's coin goal before sunset, three days running.</p>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
